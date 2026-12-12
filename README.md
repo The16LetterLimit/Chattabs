@@ -16,7 +16,7 @@ Chattabs is a client-side Minecraft Fabric mod that improves chat with channel t
 - **Hide chat** - Hide chat with optional peek/toggle keys.
 - **Popup Events** - Show accept/deny popups for friend, party, guild, trade, and duel requests, with a configurable duration and keys.
 - **Save chat history** - Save chat messages on close and restore them on the next launch.
-- **Click anywhere Prompts** - allows you to click anywhere on screen to accept a chat prompt in skyblock.
+- **Click anywhere prompts** - allows you to click anywhere on screen to accept a chat prompt in skyblock.
 ## Authors
 
 - The16LetterLimit
