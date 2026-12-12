@@ -8,7 +8,6 @@ Chattabs is a client-side Minecraft Fabric mod that improves chat with channel t
 - **Movable chat window** - Move and resize the chat window.
 - **Chat copy/delete** - Copy or delete chat messages.
 - **Chat screenshot** - Save a screenshot of visible chat.
-- **Right-click copy** - Copy chat messages by right-clicking (with optional Ctrl requirement).
 - **Chat search** - Filter chat history by text.
 - **Chat shortcuts** - Expand trigger phrases into predefined messages when sending.
 - **Skyblock level filter** - Hide SkyBlock chat messages from players below a selected level, with exclusions.
@@ -17,7 +16,7 @@ Chattabs is a client-side Minecraft Fabric mod that improves chat with channel t
 - **Hide chat** - Hide chat with optional peek/toggle keys.
 - **Popup Events** - Show accept/deny popups for friend, party, guild, trade, and duel requests, with a configurable duration and keys.
 - **Save chat history** - Save chat messages on close and restore them on the next launch.
-
+- **Click anywhere Prompts** - allows you to click anywhere on screen to accept a chat prompt in skyblock.
 ## Authors
 
 - The16LetterLimit
